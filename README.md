@@ -38,7 +38,6 @@ This Power BI dashboard was designed to solve that: a single-page analytical too
 
 - `Checkly_Analytics_Dashboard.pbix` — Power BI dashboard file (open with Power BI Desktop)
 - `docs/PowerBI_Technical_Documentation.pdf` — full technical documentation (data model, DAX measures, RLS config, error handling, UI/UX design notes)
-- `docs/Practical_Training_Report.pdf` — my full internship report
 
 > **Note:** `.pbix` files can't be previewed directly on GitHub. To view or interact with the dashboard, open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free).
 
